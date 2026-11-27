@@ -53,7 +53,7 @@ A Two-Models approach using Logistic Regression was implemented to estimate indi
 | Qini AUC | -0.073559 |
 | Uplift AUC | -0.002884 |
 
-Despite an average predicted uplift close to the estimated ATE, ranking metrics indicated limited ability to identify customers with higher incremental response potential.
+The analysis highlights both the potential and limitations of uplift modeling: with rare conversions, ranking metrics become noisy, and a well-calibrated average effect does not guarantee reliable customer-level prioritization.
 
 ![Uplift Evaluation](images/uplift_evaluation.png)
 
@@ -78,4 +78,10 @@ This project demonstrates how statistical experimentation, causal inference, and
 
 An important finding is that accurately estimating the average impact of a campaign does not necessarily translate into accurately identifying which individual customers will benefit most from it.
 
-The analysis highlights both the potential and limitations of uplift modeling for data-driven marketing decisions.
+The analysis highlights both the potential and limitations of uplift modeling: with rare conversions, ranking metrics become noisy, and a well-calibrated average effect does not guarantee reliable customer-level prioritization.
+
+## Limitations
+
+- Single train/test split (70/30, `random_state=42`); results were not validated across multiple splits or bootstrap resamples.
+- Very low conversion rate (~1%), which makes uplift ranking metrics unstable.
+- Only a linear Two-Models approach was tested; more flexible learners and `visit` or `spend` as outcomes remain unexplored.
