@@ -30,10 +30,12 @@ Both email campaigns showed improvements in conversion compared with the control
 
 Average Treatment Effect (ATE) estimates showed positive incremental effects for both campaigns:
 
-| Campaign | Estimated ATE |
-|---|---:|
-| Mens E-Mail | +0.6805 pp |
-| Womens E-Mail | +0.3111 pp |
+| Campaign | Estimated ATE | 95% CI |
+|---|---:|---:|
+| Mens E-Mail | +0.6805 pp | [0.50, 0.86] |
+| Womens E-Mail | +0.3111 pp | [0.15, 0.47] |
+
+Both confidence intervals exclude zero, indicating statistically significant incremental effects for both campaigns.
 
 ![Treatment Effects](images/treatment_effects.png)
 
